@@ -1,0 +1,167 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+body{
+    width: 100%;
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+#container{
+    width: 100%;
+    height: 100%;
+}
+#navbar{
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+    width: 100%; 
+    box-sizing: border-box;
+    background-color: #ffcf77;
+}
+#navbar h1, #menu-btn, #a-navbar{
+    background-color: #ffcf77;
+}
+#a-navbar{
+    display: flex;
+    gap: 20px;
+    list-style: none;
+    font-size: 18px;
+    align-items: center;
+}
+.linked-navbar{
+    background-color: transparent;
+    text-decoration: none;
+    color: black;
+}
+#menu-btn{
+    font-size: 30px;
+    cursor: pointer;
+    border: none;
+    display: none;
+}
+.linked-navbar:hover, #menu-btn:hover{
+    color: white;
+}
+#content{
+    min-height: 100vh;
+    width: 99%;
+    background-color: #f5e2bf;
+    flex-wrap: wrap;
+    padding: 20px;
+    font-size: 35px;
+}
+#cards{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+img{
+    width: 100%;
+    height: 350px;
+}
+h3{
+    padding: 5px;
+}
+p{
+    font-size: 16px;
+}
+#adress{
+    width: 100%;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    height: 100px;
+}
+.download{
+    text-decoration: none;
+    color: rgb(0, 0, 0);
+    background-color: #e0e0e0;
+    font-size: 20px;
+    margin: 10px 0;
+    padding: 5px;
+    display: flex;
+    flex-direction: column;     
+    justify-content: space-between; 
+    text-align: center;
+    border-radius: 10px;
+    bottom: 0;
+    cursor: pointer;
+}
+.download:hover{
+    background-color: #e0e0e07e;
+}
+.card {
+    width: 300px;
+    background: #333333;
+    color: #e0e0e0;
+    height: 600px;
+    padding: 10px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1); 
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between; 
+    text-align: center;
+}
+.card .download {
+  margin-top: auto; 
+}
+.card .actions {
+    margin-top: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 1px; 
+}
+.card p {
+    font-size: 16px;
+    flex-grow: 1; 
+}
+.card img {
+    width: 100%;
+    border-radius: 12px;
+    margin-bottom: 10px;
+}
+.card h3{
+    margin-bottom: 8px;
+    font-size: 20px;
+}
+.card .buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: auto; 
+}
+.empty {
+  font-size: 22px;
+  color: #444;
+  text-align: center;
+  margin-top: 50px;
+}
+.download:nth-child(1) {
+  background-color: #ff6666;
+  color: white;
+}
+.download:nth-child(1):hover {
+  background-color: #ff3333;
+}
+@media(max-width: 768px){
+  #a-navbar{
+      display: none;
+      position: absolute;
+      top: 60px;
+      left: 0;
+      width: 100%;
+      background-color: #ffcf77;
+      flex-direction: column;
+      gap: 15px;
+      padding: 20px;
+  }
+  #a-navbar.show {
+    display: flex;
+  }
+  #menu-btn {
+    display: block; 
+  }
+}
